@@ -1,0 +1,6 @@
+{
+  "name": "YamoWifi",
+  "description": "Portail Captif Wi-Fi & Tableau de Bord Premium pour MikroTik avec intégration de paiements Mobile Money (Orange Money / MTN MoMo au Cameroun)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

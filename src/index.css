@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom high-end YamoWifi Colors */
+  --color-neon-green: #88E91A;
+  --color-brand-green: #7ED957;
+  --color-brand-cyan: #00C2FF;
+  --color-brand-blue: #38B6FF;
+  
+  --color-depth-black: #050505;
+  --color-card-dark: #111111;
+}
+
+/* Custom glow effects & glassmorphism scrollbars */
+@layer utilities {
+  .glass-card {
+    background: rgba(17, 17, 17, 0.7);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  
+  .glass-card-green {
+    background: rgba(126, 217, 87, 0.05);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(126, 217, 87, 0.2);
+  }
+
+  .glass-card-cyan {
+    background: rgba(0, 194, 255, 0.05);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(0, 194, 255, 0.2);
+  }
+  
+  .glow-green {
+    text-shadow: 0 0 15px rgba(136, 233, 26, 0.6);
+  }
+  
+  .glow-cyan {
+    text-shadow: 0 0 15px rgba(0, 194, 255, 0.6);
+  }
+
+  .glow-box-green {
+    box-shadow: 0 0 25px rgba(136, 233, 26, 0.25);
+  }
+  
+  .glow-box-cyan {
+    box-shadow: 0 0 25px rgba(0, 194, 255, 0.25);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #88E91A 0%, #00C2FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .bg-gradient-brand {
+    background: linear-gradient(135deg, #7ED957 0%, #00C2FF 100%);
+  }
+}
+
+/* Custom styled scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c2333;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38B6FF;
+}
+
+body {
+  background-color: #050505;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
